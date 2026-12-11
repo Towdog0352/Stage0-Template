@@ -42,24 +42,29 @@ void main() {
     // from 0 to 360, using an arithmetic operator, and store this value in a
     // variable `normalizedAngle`. Then print the value of `normalizedAngle`.
     int rawEncoderDegrees = 560;
-
+    int normalizedAngle = rawEncoderDegrees % 360;
+    System.err.println(normalizedAngle);
 
     // Using only the increment operator, add 1 to the `timer` variable below.
     // Then print the value of `timer`.
     int timer = 1000;
-
+    timer++;
+    System.out.println(timer);
 
     // Using only the decrement operator, subtract 1 from the `secondsLeftInMatch`
     // variable below. Then print the value of `secondsLeftInMatch`.
     int secondsLeftInMatch = 85;
-
+    secondsLeftInMatch--;
+    System.out.println(secondsLeftInMatch);
 
     // Print the sum, difference, product, and quotient of the two variables
     // `num1` and `num2`. Especially take note of how the quotient is printed,
     // recalling the earlier explanation about how Java handles division of integers.
     int num1 = 15;
     int num2 = 2;
-
+    System.out.println(num1 + num2);
+    System.out.println(num1 - num2);
+    System.out.println(num1 / num2);
 
     // Create a variable `avg` of type `double`, and assign to it the average
     // of the values 2, 5, and 4. Then print the value of `avg`.
@@ -67,5 +72,11 @@ void main() {
     // In programming, we refer to such removal of decimal parts as
     // "truncation", and it often results in a loss of information if handled
     // incorrectly.
+    double num3 = 2;
+    double num4 = 5;
+    double num5 = 4;
+    double avg = (num3 + num4 + num5)/3;
+    System.out.println(avg);
 
+    
 }
